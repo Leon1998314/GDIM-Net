@@ -1,2 +1,2 @@
-# MGIR-Net
+# GDIM-Net
 
